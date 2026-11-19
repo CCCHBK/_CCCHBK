@@ -3,6 +3,15 @@
 ## Event
 
 - CCCHBK symposium
+- 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
+- or [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
+- Plan to discuss vision and funding options for CCCHBK
+- John Henry will share his vision for a space for playful learning
+- and social justice advocacy and civic engagement
+
+## Past Evnts
+
+- CCCHBK symposium
 - 2026-11-13 Friday 1pm - 4pm @ [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
  - virtual due to last minute medical emergency
 - ~~CCCHBK symposium @ WC Art - 351 Jay Street in downtown~~
