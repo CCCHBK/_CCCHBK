@@ -9,7 +9,7 @@
 - John Henry will share his vision for a space for playful learning
 - and social justice advocacy and civic engagement
 
-## Past Evnts
+## Past Events
 
 - CCCHBK symposium
 - 2026-11-13 Friday 1pm - 4pm @ [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
@@ -91,10 +91,10 @@ In the overlapping time frame from 1988 to 1997, Mr. Thompson was a professor at
 
 Mr. Thompson returned to NYU-ITP in 2020 as a visiting scholar to continue his exploration of technology and creative expression. He rejoined the faculty in the fall of 2020 as an adjunct instructor to teach an updated version of “Introduction to Computational Media”, and other courses centered on creative computing and social justice.
 
-Current work: https://jht1493.net/
+[Current work](https://jht1493.net/)
 
-Creative Computing Club House Brooklyn – https://github.com/CCCHBK/_CCCHBK
+[Creative Computing Club House Brooklyn](https://github.com/CCCHBK/_CCCHBK)
 
-Social Justice – https://woke-mind.github.io/Movement/
+[Social Justice](https://woke-mind.github.io/Movement/)
 
 
