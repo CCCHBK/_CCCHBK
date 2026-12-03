@@ -3,17 +3,22 @@
 ## Event
 
 - CCCHBK symposium
+- 2026-12-04 Friday 2pm - 4pm @ WC Art - 351 Jay Street in downtown
+- JHT's review of The Algebra Project webinar
+- JHT's review of Ken's https://civicchat.nyc
+- Plan to discuss vision and funding options for CCCHBK
+
+## Past Events
+
+- CCCHBK symposium
 - 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
 - or [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
 - Plan to discuss vision and funding options for CCCHBK
 - John Henry will share his vision for a space for playful learning
 - and social justice advocacy and civic engagement
-
-## Past Events
-
 - CCCHBK symposium
 - 2026-11-13 Friday 1pm - 4pm @ [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
- - virtual due to last minute medical emergency
+- virtual due to last minute medical emergency
 - ~~CCCHBK symposium @ WC Art - 351 Jay Street in downtown~~
 - ~~2026-11-13 Friday 1pm - 4pm @ [W C Art](https://wcartiprc.com/)~~
 - Plan to discuss vision and funding options for CCCHBK
@@ -35,9 +40,7 @@ is the embodiment of a vision of learning that is
 - attend in person (or on screens) in free spaces this summer 2026
 - approximate locations: brooklyn 11201, 11234,
 - and globally via the World Wide Web.
-- 
-offered by [John Henry Thompson](https://www.johnhenrythompson.com/) 
-
+- offered by [John Henry Thompson](https://www.johnhenrythompson.com/)
 
 ## Grounding
 
@@ -65,7 +68,7 @@ offered by [John Henry Thompson](https://www.johnhenrythompson.com/)
 - [future-sketches](https://www.media.mit.edu/groups/future-sketches/overview/)
 
 - [Algebra Project - secure math literacy](https://algebra.org/)
-  
+
 ## Inspiration
 
 - [Seymour Papert](https://jht1493.net/johnhenrythompson/0-refections-on-learning.html)
@@ -73,8 +76,9 @@ offered by [John Henry Thompson](https://www.johnhenrythompson.com/)
 
 [![IMG_3807-resisting.jpeg](images/IMG_3807-resisting.jpeg)](./resisting.md)<br/>
 **[Black World Aesthetics](./resisting.md)**
+
 - [Black STEA2M Ecologies as a Technology of Social Justice](https://woke-mind.github.io/Movement/#inspiration)
-  
+
 ![IMG_5174-iron-pixel.jpg](images/IMG_5174-iron-pixel.jpg)
 
 ![colorized-jht](images/colorized-jht.jpg)
@@ -96,5 +100,3 @@ Mr. Thompson returned to NYU-ITP in 2020 as a visiting scholar to continue his e
 [Creative Computing Club House Brooklyn](https://github.com/CCCHBK/_CCCHBK)
 
 [Social Justice](https://woke-mind.github.io/Movement/)
-
-
