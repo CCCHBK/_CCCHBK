@@ -10,9 +10,9 @@
 
 ## Past Events
 
-<details>
+<!-- <details> -->
 
-<summary>details</summary>
+<!-- <summary>details</summary> -->
 
 - CCCHBK symposium
 - 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
@@ -29,7 +29,7 @@
 - John Henry will share his vision for a space for playful learning
 - and social justice advocacy and civic engagement
 
-</details>
+<!-- </details> -->
 
 ## Creative Computing Club House Brooklyn
 
