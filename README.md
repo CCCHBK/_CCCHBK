@@ -1,4 +1,4 @@
-# [CCCHBK](https://github.com/CCCHBK/_CCCHBK.git)
+# [CCCHBK](https://github.com/CCCHBK/_CCCHBK.git) Creative Computing Club House Brooklyn
 
 ## Event
 
