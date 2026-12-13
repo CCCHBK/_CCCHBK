@@ -2,16 +2,17 @@
 
 ## Event
 
-- CCCHBK symposium
-- 2026-12-04 Friday 2pm - 4pm @ WC Art - 351 Jay Street in downtown
-- JHT's review of The Algebra Project webinar
-- JHT's review of Ken's https://civicchat.nyc
-- Plan to discuss vision and funding options for CCCHBK
+- CCCHBK symposium 
+- 2026-12-16 Wed xx @ WC Art - 351 Jay Street in downtown
 
 ## Past Events
 <!-- <details> -->
 <!-- <summary>details</summary> -->
-## CCCHBK symposium - 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
+## - CCCHBK symposium - 2026-12-04 Friday 2pm - 4pm @ WC Art - 351 Jay Street in downtown
+- JHT's review of The Algebra Project webinar
+- JHT's review of Ken's https://civicchat.nyc
+- Plan to discuss vision and funding options for CCCHBK
+## - CCCHBK symposium - 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
 - or [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
 - Plan to discuss vision and funding options for CCCHBK
 - John Henry will share his vision for a space for playful learning
