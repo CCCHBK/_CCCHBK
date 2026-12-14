@@ -3,21 +3,23 @@
 ## Event
 
 - CCCHBK symposium 
-- 2026-12-16 Wed xx @ WC Art - 351 Jay Street in downtown
+- 2026-12-16 Wed XXXXXX @ WC Art - 351 Jay Street in downtown
 
 ## Past Events
 <!-- <details> -->
 <!-- <summary>details</summary> -->
-## - CCCHBK symposium - 2026-12-04 Friday 2pm - 4pm @ WC Art - 351 Jay Street in downtown
+## - CCCHBK symposium - 2026-12-11 Fri 2pm - 4pm @ WC Art - 351 Jay Street in downtown
+- JHT box making
+## - CCCHBK symposium - 2026-12-04 Fri 2pm - 4pm @ WC Art - 351 Jay Street in downtown
 - JHT's review of The Algebra Project webinar
 - JHT's review of Ken's https://civicchat.nyc
 - Plan to discuss vision and funding options for CCCHBK
-## - CCCHBK symposium - 2026-11-20 Friday 1pm - 2pm @ room 409, 370 Jay St.
+## - CCCHBK symposium - 2026-11-20 Fri 1pm - 2pm @ room 409, 370 Jay St.
 - or [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
 - Plan to discuss vision and funding options for CCCHBK
 - John Henry will share his vision for a space for playful learning
 - and social justice advocacy and civic engagement
-## - CCCHBK symposium - 2026-11-13 Friday 1pm - 4pm @ [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
+## - CCCHBK symposium - 2026-11-13 Fri 1pm - 4pm @ [On zoom](https://nyu.zoom.us/my/john.henry.thompson)
 - virtual due to last minute medical emergency
 - ~~CCCHBK symposium @ WC Art - 351 Jay Street in downtown~~
 - ~~2026-11-13 Friday 1pm - 4pm @ [W C Art](https://wcartiprc.com/)~~
