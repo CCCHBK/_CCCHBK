@@ -2,7 +2,8 @@
 
 ## Event
 
-## - CCCHBK symposium - 2026-12-16 Wed 2pm @ WC Art - 351 Jay Street 11201, downtown Brooklyn
+## - CCCHBK symposium 
+## - 2026-12-16 Wed 2pm @ WC Art - 351 Jay Street 11201, downtown Brooklyn
 
 ## Past Events
 <!-- <details> -->
